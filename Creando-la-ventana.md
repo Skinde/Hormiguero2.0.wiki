@@ -30,4 +30,4 @@ Por ultimo hay que dibujar la pantalla y limpiarla cada vez que el programa reco
 
 > Basicamente llena la pantalla entera del color negro
 
-[siguiente ->](https://github.com/Skinde/Hormiguero2.0/wiki/Entendiendo-SFML-y-por-que-Miguel-se-complica)
+[siguiente ->](https://github.com/Skinde/Hormiguero2.0/wiki/Entendiendo-SFML)
