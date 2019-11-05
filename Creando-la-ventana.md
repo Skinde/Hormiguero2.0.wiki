@@ -4,9 +4,9 @@
 
     `sf::RenderWindow Ventana(sf::VideoMode(800, 600), "My window");`
 
-> RenderWindow es un  tipo de SFML
+> RenderWindow es un tipo de SFML
 
-> VideoMode es otra de esas funciones que no se que hacen pero SFML parece necesitarlas
+> VideoMode es una de esas funciones que no se que hacen pero SFML parece necesitarlas
 
 Luego de eso entramos al loop principal. En este, tenemos que verificar en cada momento si el usuario a cerrado la ventana
 
