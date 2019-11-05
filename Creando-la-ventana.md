@@ -8,7 +8,7 @@
 
 Luego de eso entramos al loop principal. En este, tenemos que verificar en cada momento si el usuario a cerrado la ventana
 
-`
+
 
         while (Ventana.isOpen())
         {
@@ -19,11 +19,12 @@ Luego de eso entramos al loop principal. En este, tenemos que verificar en cada 
             if (event.type == sf::Event::Closed)
                 Ventana.close();
          }
-`
+
 
 > Como podemos observar SFML tiene un bool (boleano) que verifica si la ventana esta cerrada o abierta y esto se cambia atravez de el metodo Ventana.close() y se lee con Ventana.isOpen() ademas SFML tiene un objeto del tipo evento que es alertado por el cpu en caso de que la ventana se hubiera cerrado
  
 Por ultimo hay que limpiar la pantalla cada vez que el programa completo el Loop
 
-    `window.clear(sf::Color::Black);`
+    window.clear(sf::Color::Black);
+
 > Basicamente llena la pantalla entera del color negro
