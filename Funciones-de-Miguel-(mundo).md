@@ -5,10 +5,6 @@ por ejemplo:
 
 crea un rectangulo y te devuelve su pocision en la memoria
 
-    void fm.retornar_figuras()
-
-retorna todas las figuras del vector array_de_rectangulos
-
     void fm.eliminar_rectangulo(int figura)
 
 toma como entrada la posicion en la memoria de la figura (la posicion en el vector array_de_rectangulos) y elimina el rectangulo (lo elimina del vector)
