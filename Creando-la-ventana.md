@@ -1,3 +1,5 @@
+* SFML utiliza `sf::` para acceder a sus funciones como iostream es a `std::`
+
 * Para crear la "ventana" (window) con SFML se utliza
 
     `sf::RenderWindow window(sf::VideoMode(ventana_X, ventana_Y), "My window");`
