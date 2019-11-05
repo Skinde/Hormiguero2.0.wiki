@@ -3,7 +3,7 @@ por ejemplo:
 
     int fm.rectangulo(int x,int y,int tamano_x,int tamano_y)
 
-crea un rectangulo y te devuelve su pocision en la memoria
+crea un rectangulo y te devuelve su posición en la memoria
 
     void fm.eliminar_rectangulo(int figura)
 
