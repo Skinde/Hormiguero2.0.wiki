@@ -1,4 +1,4 @@
-Ahora podemos utilizar rectangulos como en pygames **desde el Main.cpp (o cualquier otro archivo que importe head.h donde está mundo aka funciones de miguel )**
+**desde el Main.cpp (o cualquier otro archivo que importe head.h donde está mundo aka funciones de miguel )**
 
 ### 1) Dibujar un rectangulo
 
