@@ -10,5 +10,5 @@
 
         window.draw(**FIGURA**);
 
-como notaran es muy estresante tener que dibujar cada figura a cada rato por lo que cree la clase "funciones_de_miguel" (que alguien le cambio el nombre a mundo y no se por que por que no tiene nada que ver) esta simplemente **maneja un array con todas las FIGURAS que quieres dibujar** y las dibuja todas al final del codigo 
+como notaran es muy estresante tener que dibujar cada figura a cada rato por lo que cree la clase "funciones_de_miguel" (que alguien le cambio el nombre a mundo y no se por que por que no tiene nada que ver) esta simplemente **MANEJA UN ARRAY CON TODAS LAS FIGURAS QUE QUIERES DIBUJAR** y las dibuja todas al final del codigo 
 
