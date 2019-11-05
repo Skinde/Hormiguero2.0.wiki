@@ -10,4 +10,4 @@
 
         Ventana.draw(FIGURA);
 
-
+[siguiente ->](https://github.com/Skinde/Hormiguero2.0/wiki/Por-que-Miguel-se-complica)
