@@ -1,5 +1,3 @@
-* SFML utiliza `sf::` para acceder a sus funciones como iostream es a `std::`
-
 * SFML (a diferencia de pygames) funciona de una manera en la que primero hay que crear una figura y luego la puedes dibujar
 
 1. Creas la figura con:
