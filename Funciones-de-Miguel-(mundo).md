@@ -7,7 +7,7 @@ crea un rectangulo y te devuelve su posición en la memoria
 
     void fm.eliminar_rectangulo(int figura)
 
-toma como entrada la posicion en la memoria de la figura (la posicion en el vector array_de_rectangulos) y elimina el rectangulo (lo elimina del vector)
+toma como entrada la posición en la memoria de la figura (la posición en el vector array_de_rectangulos) y elimina el rectangulo (lo elimina del vector)
 
     void fm.cambiar_color(int figura, int r, int g, int b)
 
