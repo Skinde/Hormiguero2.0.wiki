@@ -44,5 +44,5 @@ luego el codigo al final de completar su Loop dibuja todo lo que esta dentro del
 
 para ello llama a la funcion retornar_figuras() la cual retorna el vector de figuras. y luego, recorre todas las figuras dentro del vector dibujandolas una por una 
 
-       
+[siguiente ->](https://github.com/Skinde/Hormiguero2.0/wiki/Funciones-de-Miguel-(mundo))
         
